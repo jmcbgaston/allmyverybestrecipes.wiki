@@ -2,7 +2,7 @@ Welcome to the allmyverybestrecipes wiki!
 
 # **AllMyRecipes Design Documents**
 
-AllMyRecipes Live
+AllMyRecipes Live (in progress)
 
 * [MVP List](https://github.com/jmcbgaston/allmyverybestrecipes/wiki/MVP-List)
 * [Schema](https://github.com/jmcbgaston/allmyverybestrecipes/wiki/Schema)
